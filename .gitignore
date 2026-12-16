@@ -1,0 +1,7 @@
+_site/
+.cache/
+.venv/
+__pycache__/
+.DS_Store
+._*
+tools/
